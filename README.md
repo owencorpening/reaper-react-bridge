@@ -5,6 +5,8 @@
 
 # REAPER React Bridge
 
+[![license](https://img.shields.io/github/license/owencorpening/reaper-react-bridge)](LICENSE.md)
+
 **Build professional effect UIs for REAPER using React + Python**
 
 Stop fighting with JSFX's 1995-era UI toolkit. Build gorgeous, responsive effect interfaces using modern web technologies, while keeping REAPER's rock-solid audio processing.
@@ -498,6 +500,8 @@ MIT License - Use it, modify it, share it. Just credit the source.
 
 See [LICENSE](LICENSE) for details.
 
+Brand art in `brand/` is not covered by this licence; see `brand/license.txt`.
+
 ---
 
 ## Contact
@@ -511,3 +515,7 @@ See [LICENSE](LICENSE) for details.
 **Status:** Experimental. Works for personal use. Shared for others who might find it useful.
 
 **Last Updated:** October 2025
+
+---
+
+<sub>**AN OAT TOOL** from [Owen's Applied Thinking](https://owensappliedthinking.com/): *Where reasoning meets the real world.*</sub>
