@@ -1,4 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/banner/reaper-react-bridge-readme-1280x320-dark.png">
+  <img src="brand/banner/reaper-react-bridge-readme-1280x320.png" alt="REAPER React Bridge: React UIs for REAPER JSFX effects, through a Python bridge." width="100%">
+</picture>
+
 # REAPER React Bridge
+
+[![license](https://img.shields.io/github/license/owencorpening/reaper-react-bridge)](LICENSE.md)
 
 **Build professional effect UIs for REAPER using React + Python**
 
@@ -493,6 +500,8 @@ MIT License - Use it, modify it, share it. Just credit the source.
 
 See [LICENSE](LICENSE) for details.
 
+Brand art in `brand/` is not covered by this licence; see `brand/license.txt`.
+
 ---
 
 ## Contact
@@ -506,3 +515,7 @@ See [LICENSE](LICENSE) for details.
 **Status:** Experimental. Works for personal use. Shared for others who might find it useful.
 
 **Last Updated:** October 2025
+
+---
+
+<sub>**AN OAT TOOL** from [Owen's Applied Thinking](https://owensappliedthinking.com/): *Where reasoning meets the real world.*</sub>
