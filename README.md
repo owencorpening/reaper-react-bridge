@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/banner/reaper-react-bridge-readme-1280x320-dark.png">
+  <img src="brand/banner/reaper-react-bridge-readme-1280x320.png" alt="REAPER React Bridge: React UIs for REAPER JSFX effects, through a Python bridge." width="100%">
+</picture>
+
 # REAPER React Bridge
 
 **Build professional effect UIs for REAPER using React + Python**
